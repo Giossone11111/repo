@@ -3,30 +3,107 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Eventi Live</title>
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/hls.js@latest"></script>
   <style>
-    body { margin: 0; background: #000; display: flex; align-items: center; height: 100vh; }
-    video { width: 100%; max-height: 100vh; }
+    body { font-family: system-ui, sans-serif; margin: 0; padding: 14px; background: #f5f7f9; color: #111; }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+    .btn-refresh { background: #ef4444; color: #fff; border: 0; padding: 8px 14px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+    .card { background: #fff; border: 1px solid #bbf7d0; border-radius: 10px; padding: 12px; display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+    .btn-play { background: #16a34a; color: #fff; border: 0; width: 42px; height: 42px; border-radius: 10px; font-size: 16px; cursor: pointer; }
+    .badge { display: inline-block; background: #dcfce7; color: #15803d; font-size: 12px; padding: 3px 8px; border-radius: 6px; margin-top: 6px; }
+    .nav { display: flex; gap: 8px; margin-bottom: 12px; }
+    .btn-back { background: #2563eb; color: #fff; border: 0; padding: 8px 14px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+    .btn-restart { background: #ef4444; color: #fff; border: 0; padding: 8px 14px; border-radius: 8px; font-weight: 600; cursor: pointer; }
+    video { width: 100%; border-radius: 10px; background: #000; }
+    #player-view { display: none; }
   </style>
 </head>
 <body>
-  <video id="video" controls autoplay playsinline></video>
+  <div id="list-view">
+    <div class="top">
+      <h2 style="margin:0;">Eventi</h2>
+      <button class="btn-refresh" onclick="loadEvents()">Refresh</button>
+    </div>
+    <h3>Live ora</h3>
+    <div id="events"></div>
+  </div>
+
+  <div id="player-view">
+    <div class="nav">
+      <button class="btn-back" onclick="showList()">Eventi</button>
+      <button class="btn-restart" onclick="restartStream()">Riavvia streaming</button>
+    </div>
+    <div class="card" style="display:block; border-color:#e5e7eb;">
+      <div style="font-size:11px; color:#6b7280; font-weight:700;">STAI GUARDANDO</div>
+      <div id="now-title" style="font-weight:700; margin-top:4px;"></div>
+      <div id="now-meta" style="font-size:13px; color:#4b5563;"></div>
+    </div>
+    <video id="video" controls autoplay playsinline></video>
+  </div>
+
   <script>
     const tg = window.Telegram.WebApp;
     tg.ready();
     tg.expand();
 
-    const video = document.getElementById('video');
-    const src = 'https://tuo-link-stream.m3u8';
+    let currentUrl = '';
+    let hlsInstance = null;
 
-    if (Hls.isSupported()) {
-      const hls = new Hls({ lowLatencyMode: true });
-      hls.loadSource(src);
-      hls.attachMedia(video);
-    } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
-      video.src = src; // Safari / iOS nativo
+    async function loadEvents() {
+      const res = await fetch('./eventi.json?t=' + Date.now());
+      const data = await res.json();
+      const box = document.getElementById('events');
+      box.innerHTML = '';
+      (data.events || []).forEach(ev => {
+        const div = document.createElement('div');
+        div.className = 'card';
+        div.innerHTML = `
+          <div>
+            <div style="font-weight:700;">${ev.title}</div>
+            <div style="font-size:13px; color:#4b5563;">${ev.league || ''}</div>
+            <div style="font-size:12px; color:#6b7280;">${ev.time || ''}</div>
+            ${ev.live ? '<span class="badge">Live ora</span>' : ''}
+          </div>
+          <button class="btn-play" onclick='openEvent(${JSON.stringify(ev)})'>▶</button>
+        `;
+        box.appendChild(div);
+      });
     }
+
+    function playHls(url) {
+      currentUrl = url;
+      const video = document.getElementById('video');
+      if (hlsInstance) { hlsInstance.destroy(); hlsInstance = null; }
+      if (Hls.isSupported()) {
+        hlsInstance = new Hls({ lowLatencyMode: true });
+        hlsInstance.loadSource(url);
+        hlsInstance.attachMedia(video);
+      } else if (video.canPlayType('application/vnd.apple.mpegurl')) {
+        video.src = url;
+      }
+    }
+
+    function openEvent(ev) {
+      document.getElementById('list-view').style.display = 'none';
+      document.getElementById('player-view').style.display = 'block';
+      document.getElementById('now-title').textContent = ev.title;
+      document.getElementById('now-meta').textContent = `${ev.league || ''} · ${ev.time || ''}`;
+      playHls(ev.streamUrl);
+    }
+
+    function restartStream() {
+      if (currentUrl) playHls(currentUrl);
+    }
+
+    function showList() {
+      if (hlsInstance) { hlsInstance.destroy(); hlsInstance = null; }
+      document.getElementById('player-view').style.display = 'none';
+      document.getElementById('list-view').style.display = 'block';
+    }
+
+    loadEvents();
   </script>
 </body>
 </html>
