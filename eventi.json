@@ -7,7 +7,7 @@
       "league": "LIVE",
       "time": "27/12/2026 14:50",
       "live": true,
-      "streamUrl": "https://appmia.jokerflux.click/live/saveriobo/gu76HtF8/367109.m3u8"
+      "streamUrl": "http://80.225.88.8:7860/proxy/hls/manifest.m3u8?d=https%3A%2F%2Fappmia.jokerflux.click%2Flive%2Fsaveriobo%2Fgu76HtF8%2F367109.m3u8&disable_ssl=1"
     },
     {
       "id": "catanzaro-empoli",
