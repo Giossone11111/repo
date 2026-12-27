@@ -2,12 +2,60 @@
   "updatedAt": "27/12/2026",
   "events": [
     {
-      "id": "modena-palermo",
-      "title": "Modena - Palermo",
-      "league": "SERIE B",
-      "time": "27/12/2026 12:30",
+      "id": "arezzo-vicenza",
+      "title": "2. [14:50] Arezzo - L.R. Vicenza",
+      "league": "LIVE",
+      "time": "27/12/2026 14:50",
       "live": true,
-      "streamUrl": "https://appmia.jokerflux.click/live/ziaanna/roma/236751.m3u8"
+      "streamUrl": "https://appmia.jokerflux.click/live/saveriobo/gu76HtF8/367109.m3u8"
+    },
+    {
+      "id": "catanzaro-empoli",
+      "title": "Catanzaro - Empoli",
+      "league": "LIVE",
+      "time": "27/12/2026",
+      "live": true,
+      "streamUrl": "https://appmia.jokerflux.click/live/RosPar/a73HK7a/367110.m3u8"
+    },
+    {
+      "id": "cremonese-ascoli",
+      "title": "4. [14:50] Cremonese - Ascoli",
+      "league": "LIVE",
+      "time": "27/12/2026 14:50",
+      "live": true,
+      "streamUrl": "https://appmia.jokerflux.click/live/lello2/12345/367111.m3u8"
+    },
+    {
+      "id": "mantova-padova",
+      "title": "5. [14:50] Mantova - Padova",
+      "league": "LIVE",
+      "time": "27/12/2026 14:50",
+      "live": true,
+      "streamUrl": "https://appmia.jokerflux.click/live/FranceALdO/2723153197/367112.m3u8"
+    },
+    {
+      "id": "sudtirol-carrarese",
+      "title": "6. [14:50] Südtirol - Carrarese",
+      "league": "LIVE",
+      "time": "27/12/2026 14:50",
+      "live": true,
+      "streamUrl": "https://appmia.jokerflux.click/live/Marticasa/Casa1/367113.m3u8"
+    },
+    {
+      "id": "cesena-pisa",
+      "title": "8. [17:05] Cesena - Pisa",
+      "league": "LIVE",
+      "time": "27/12/2026 17:05",
+      "live": true,
+      "streamUrl": "https://appmia.jokerflux.click/live/Burroano1/uCeWCRh2k4/367115.m3u8"
+    },
+    {
+      "id": "sampdoria-verona",
+      "title": "9. [19:20] Sampdoria - Hellas Verona",
+      "league": "LIVE",
+      "time": "27/12/2026 19:20",
+      "live": true,
+      "streamUrl": "https://appmia.jokerflux.click/live/giacomocant7034/dJaRnDs/367116.m3u8"
     }
   ]
 }
