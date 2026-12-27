@@ -15,7 +15,7 @@
       "league": "LIVE",
       "time": "27/12/2026",
       "live": true,
-      "streamUrl": "https://appmia.jokerflux.click/live/RosPar/a73HK7a/367110.m3u8"
+      "streamUrl": "https://proxyfacilissimo.dpdns.org/proxy/hls/manifest.m3u8?d=http%3A%2F%2F80.225.88.8%3A7860%2Fproxy%2Fhls%2Fmanifest.m3u8%3Fd%3Dhttps%253A%252F%252Fappmia.jokerflux.click%252Flive%252FRosPar%252Fa73HK7a%252F367110.m3u8%26disable_ssl%3D1&api_password=Milito22."
     },
     {
       "id": "cremonese-ascoli",
@@ -23,7 +23,7 @@
       "league": "LIVE",
       "time": "27/12/2026 14:50",
       "live": true,
-      "streamUrl": "https://appmia.jokerflux.click/live/lello2/12345/367111.m3u8"
+      "streamUrl": "https://proxyfacilissimo.dpdns.org/proxy/hls/manifest.m3u8?d=http%3A%2F%2F80.225.88.8%3A7860%2Fproxy%2Fhls%2Fmanifest.m3u8%3Fd%3Dhttps%253A%252F%252Fappmia.jokerflux.click%252Flive%252Flello2%252F12345%252F367111.m3u8%26disable_ssl%3D1&api_password=Milito22."
     },
     {
       "id": "mantova-padova",
@@ -31,7 +31,7 @@
       "league": "LIVE",
       "time": "27/12/2026 14:50",
       "live": true,
-      "streamUrl": "https://appmia.jokerflux.click/live/FranceALdO/2723153197/367112.m3u8"
+      "streamUrl": "https://proxyfacilissimo.dpdns.org/proxy/hls/manifest.m3u8?d=http%3A%2F%2F80.225.88.8%3A7860%2Fproxy%2Fhls%2Fmanifest.m3u8%3Fd%3Dhttps%253A%252F%252Fappmia.jokerflux.click%252Flive%252FFranceALdO%252F2723153197%252F367112.m3u8%26disable_ssl%3D1&api_password=Milito22."
     },
     {
       "id": "sudtirol-carrarese",
@@ -39,7 +39,7 @@
       "league": "LIVE",
       "time": "27/12/2026 14:50",
       "live": true,
-      "streamUrl": "https://appmia.jokerflux.click/live/Marticasa/Casa1/367113.m3u8"
+      "streamUrl": "https://proxyfacilissimo.dpdns.org/proxy/hls/manifest.m3u8?d=http%3A%2F%2F80.225.88.8%3A7860%2Fproxy%2Fhls%2Fmanifest.m3u8%3Fd%3Dhttps%253A%252F%252Fappmia.jokerflux.click%252Flive%252FMarticasa%252FCasa1%252F367113.m3u8%26disable_ssl%3D1&api_password=Milito22."
     },
     {
       "id": "cesena-pisa",
@@ -47,7 +47,7 @@
       "league": "LIVE",
       "time": "27/12/2026 17:05",
       "live": true,
-      "streamUrl": "https://appmia.jokerflux.click/live/Burroano1/uCeWCRh2k4/367115.m3u8"
+      "streamUrl": "https://proxyfacilissimo.dpdns.org/proxy/hls/manifest.m3u8?d=http%3A%2F%2F80.225.88.8%3A7860%2Fproxy%2Fhls%2Fmanifest.m3u8%3Fd%3Dhttps%253A%252F%252Fappmia.jokerflux.click%252Flive%252FBurroano1%252FuCeWCRh2k4%252F367115.m3u8%26disable_ssl%3D1&api_password=Milito22."
     },
     {
       "id": "sampdoria-verona",
@@ -55,7 +55,7 @@
       "league": "LIVE",
       "time": "27/12/2026 19:20",
       "live": true,
-      "streamUrl": "https://appmia.jokerflux.click/live/giacomocant7034/dJaRnDs/367116.m3u8"
+      "streamUrl": "https://proxyfacilissimo.dpdns.org/proxy/hls/manifest.m3u8?d=http%3A%2F%2F80.225.88.8%3A7860%2Fproxy%2Fhls%2Fmanifest.m3u8%3Fd%3Dhttps%253A%252F%252Fappmia.jokerflux.click%252Flive%252Fgiacomocant7034%252FdJaRnDs%252F367116.m3u8%26disable_ssl%3D1&api_password=Milito22."
     }
   ]
 }
