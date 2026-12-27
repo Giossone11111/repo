@@ -7,7 +7,7 @@
       "league": "LIVE",
       "time": "27/12/2026 14:50",
       "live": true,
-      "streamUrl": "http://80.225.88.8:7860/proxy/hls/manifest.m3u8?d=https%3A%2F%2Fappmia.jokerflux.click%2Flive%2Fsaveriobo%2Fgu76HtF8%2F367109.m3u8&disable_ssl=1"
+      "streamUrl": "https://proxyfacilissimo.dpdns.org/proxy/hls/manifest.m3u8?d=http%3A%2F%2F80.225.88.8%3A7860%2Fproxy%2Fhls%2Fmanifest.m3u8%3Fd%3Dhttps%253A%252F%252Fappmia.jokerflux.click%252Flive%252Fsaveriobo%252Fgu76HtF8%252F367109.m3u8%26disable_ssl%3D1&api_password=Milito22."
     },
     {
       "id": "catanzaro-empoli",
