@@ -1,0 +1,13 @@
+{
+  "updatedAt": "27/12/2026",
+  "events": [
+    {
+      "id": "modena-palermo",
+      "title": "Modena - Palermo",
+      "league": "SERIE B",
+      "time": "27/12/2026 12:30",
+      "live": true,
+      "streamUrl": "https://appmia.jokerflux.click/live/ziaanna/roma/236751.m3u8"
+    }
+  ]
+}
